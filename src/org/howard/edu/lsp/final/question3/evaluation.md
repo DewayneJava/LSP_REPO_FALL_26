@@ -1,0 +1,3 @@
+I noticed this is a god class handling multiple responsibilities. The code selects rates and applies discounts, then calculates the total and prints and writes the details. This violates the Single Responsibility Principle.
+Additionally, there is barely any encapsulation since everything is public. Code could alter the hours or Types which makes it vulnerabl.
+Lastly, it violates the Open/Closed Principle since adding a new type or rate would require changing a lot of the code.
